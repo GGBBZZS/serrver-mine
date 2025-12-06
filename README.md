@@ -1,0 +1,2 @@
+# serrver-mine
+server mine
